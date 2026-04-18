@@ -1,0 +1,209 @@
+# ==============================================================
+# .gitignore for Hagendoborn-Neutrosophy Paradigm Project
+# ==============================================================
+
+# OS 관련 파일 | OS Files
+========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE 및 에디터 | IDE & Editor
+================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.atom/
+.project
+.pydevproject
+*.code-workspace
+*.vscode
+
+# Python 관련 | Python
+=======================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node 관련 | Node.js
+======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+.node_repl_history
+*.tsbuildinfo
+
+# 로컬 환경 변수 | Environment Variables
+==========================================
+.env
+.env.local
+.env.*.local
+
+# 맥 관련 | macOS
+=================
+.AppleDouble
+.LSOverride
+.TemporaryItems
+
+# 윈도우 관련 | Windows
+=======================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# 백업 및 임시 파일 | Backups & Temp
+=====================================
+*.bak
+*.backup
+*.tmp
+*.temp
+*~
+.~*
+*.swp
+*.swo
+.*
+!.gitignore
+!.github
+
+# Office 관련 임시 파일 | Office Temp
+======================================
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.docx~
+*.xlsx~
+*.tmp
+
+# 로그 파일 | Logs
+==================
+*.log
+logs/
+*.log.*
+
+# 기타 | Others
+===============
+.cache/
+*.cache
+.sass-cache/
+.venv
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# 로컬 테스트 파일 | Local Test Files
+======================================
+test_*.py
+*_test.py
+/test/
+/tests/
+
+# 린트 및 포매터 결과 | Lint Results
+====================================
+.flake8
+.pylintrc
+
+# IDE 플러그인 캐시 | IDE Plugin Caches
+=======================================
+.clangd/
+.cache/
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# 생성된 파일 | Generated Files
+==============================
+dist/
+build/
+*.egg-info/
+
+# 개인 설정 파일 | Personal Config
+==================================
+.personal-config
+personal_settings.json
+config.local.json
+
+# ==============================================================
+# 프로젝트 특화 설정 | Project-Specific
+# ==============================================================
+
+# 선언문 관련 임시 작업 파일
+/work/
+/temp/
+/draft/
+*.tmp.docx
+*.backup.docx
+
+# 분석 및 연구 관련
+/analysis/
+/research/
+*.analysis
+*.research.json
+
+# 개인 노트 (공개하지 않을 항목)
+/private/
+/notes/
+*.private
+*.personal
+
+# 미디어 임시 파일 (필요시 추가)
+/media/tmp/
+*.tmp.mp4
+*.tmp.png
+
+# ==============================================================
+# 추가 예외 | Exceptions
+# ==============================================================
+
+# 아래의 파일들은 무시 목록에서 제외 (반드시 커밋)
+# The following files are EXCEPTIONS to the ignore list:
+
+# 중요한 설정 파일
+!.github/
+!.gitignore
+!.editorconfig
+
+# 문서 폴더
+!/docs/
+!/README.md
+!/LICENSE
+
+# ==============================================================
+# 끝 | End of .gitignore
+# ==============================================================
